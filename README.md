@@ -1,4 +1,6 @@
-Live at [https://neverforget.streamlit.app/]
+## 🌐 Live Demo
+🔗 **Live App:** https://neverforget.streamlit.app
+
 
 # Never Forget – Spaced Revision App 🧠
 
